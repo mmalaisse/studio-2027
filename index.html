@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Studio 2027</title>
+  <meta name="description" content="Trouver son thème, puis produire ses vidéos.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#17181b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Instrument+Sans:wght@400..700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="evitement" href="#page" onclick="document.getElementById('page').focus();return false">Aller au contenu</a>
+  <nav class="cote" aria-label="Pages">
+    <p class="marque">Studio <b>2027</b></p>
+      <a href="#/accueil" data-page="accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Accueil</span></a>
+      <a href="#/theme" data-page="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>Trouver mon thème</span></a>
+      <a href="#/decortiquer" data-page="decortiquer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 10h16M9 6l-2 4M15 6l-2 4"/></svg><span>Décortiquer</span></a>
+      <a href="#/idees" data-page="idees"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v1h6v-1a6 6 0 0 0-3-11z"/></svg><span>Idées</span></a>
+      <a href="#/projets" data-page="projets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM9 11h6M9 15h6"/></svg><span>Scripts</span></a>
+      <a href="#/montage" data-page="montage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM6 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM8 9l12 8M8 15 20 7"/></svg><span>Aide au montage</span></a>
+      <a href="#/calendrier" data-page="calendrier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><span>Calendrier</span></a>
+      <a href="#/ia" data-page="ia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Parler à l'IA</span></a>
+      <a href="#/reglages" data-page="reglages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M9 4v6M15 14v6"/></svg><span>Réglages</span></a>
+  </nav>
+  <main id="page" tabindex="-1"><noscript>Ce site a besoin de JavaScript.</noscript></main>
+  <div id="feuille" class="feuille" hidden>
+    <a href="#/theme" data-page="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><span>Trouver mon thème</span></a>
+    <a href="#/montage" data-page="montage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM6 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM8 9l12 8M8 15 20 7"/></svg><span>Aide au montage</span></a>
+    <a href="#/calendrier" data-page="calendrier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><span>Calendrier</span></a>
+    <a href="#/ia" data-page="ia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Parler à l'IA</span></a>
+    <a href="#/reglages" data-page="reglages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M9 4v6M15 14v6"/></svg><span>Réglages</span></a>
+  </div>
+  <nav class="bas" aria-label="Pages (téléphone)">
+    <a href="#/accueil" data-page="accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Accueil</span></a>
+    <a href="#/decortiquer" data-page="decortiquer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 10h16M9 6l-2 4M15 6l-2 4"/></svg><span>Décortiquer</span></a>
+    <a href="#/idees" data-page="idees"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v1h6v-1a6 6 0 0 0-3-11z"/></svg><span>Idées</span></a>
+    <a href="#/projets" data-page="projets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM9 11h6M9 15h6"/></svg><span>Scripts</span></a>
+    <button type="button" id="bouton-plus" aria-expanded="false" aria-controls="feuille"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg><span>Plus</span></button>
+  </nav>
+  <div id="etat" role="status" aria-live="polite"></div>
+  <script src="/vie-hub/commun/sauvegarde.js" onerror="this.remove()"></script>
+  <script src="js/stock.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/ia.js"></script>
+  <script src="js/medias.js"></script>
+  <script src="js/formats.js"></script>
+  <script src="js/analyse.js"></script>
+  <script src="js/pages/accueil.js"></script>
+  <script src="js/pages/theme.js"></script>
+  <script src="js/pages/decortiquer.js"></script>
+  <script src="js/pages/idees.js"></script>
+  <script src="js/pages/projets.js"></script>
+  <script src="js/pages/prompteur.js"></script>
+  <script src="js/pages/montage.js"></script>
+  <script src="js/pages/calendrier.js"></script>
+  <script src="js/pages/chat.js"></script>
+  <script src="js/pages/reglages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
