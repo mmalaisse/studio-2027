@@ -40,7 +40,7 @@
   }
 
   S.pages.montage = {
-    titre: 'Montage',
+    titre: 'Vérifier',
     html(id) {
       const [c, doc] = coll(id);
       const d = S.Stock.doc(c, doc) || {};
@@ -52,7 +52,7 @@
       const faits = LISTE.reduce((n, [, l]) => n + l.filter(([k]) => coches[k]).length, 0);
       const r = resultat || d.analyse || null;
       return h`
-      <h1>Aide au montage</h1>
+      <h1>Vérifier le montage</h1>
       <label class="champ">Pour quelle vidéo ?<select id="choix-projet">${opt('', id, 'Aucune en particulier')}${projets.map(p => opt(p.id, id, p.titre || 'Vidéo sans titre'))}</select></label>
 
       <section class="bloc">
@@ -105,6 +105,7 @@
         travail = '';
         if (S.route().nom === 'montage') S.render();
       };
+      if (S.exportAVerifier) { const f = S.exportAVerifier; S.exportAVerifier = null; setTimeout(() => prendre(f)); }
       S.$('#fichier-montage').addEventListener('change', e => prendre(e.target.files[0]));
       z.addEventListener('dragover', e => { e.preventDefault(); z.classList.add('survol'); });
       z.addEventListener('dragleave', () => z.classList.remove('survol'));

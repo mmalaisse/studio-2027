@@ -192,6 +192,22 @@ fieldset.bloc legend { padding: 0 6px; }
 #etat.vu { opacity: 1; }
 #etat.erreur { background: #8c1d18; }
 
+/* filmer, monter */
+.tourne { list-style: none; padding: 0; } .tourne li { border-bottom: 1px solid var(--trait); margin: 0; } .tourne .coche { min-height: 56px; font-size: 1.08rem; }
+.sujets button { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; width: 100%; min-height: 56px; padding: 12px 4px; background: none; border: 0; color: inherit; font: 400 1rem var(--corps); text-align: left; cursor: pointer; }
+.sujets strong { font-size: 1.1rem; }
+summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+.rushs { list-style: none; padding: 0; margin: 16px 0; }
+.plan { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--trait); margin: 0; }
+.plan img { width: 84px; height: 140px; object-fit: cover; border-radius: 6px; flex: none; }
+.plan.jete { opacity: .6; } .plan.jete img { height: 60px; }
+.plan-corps { flex: 1; min-width: 0; } .plan-nom { margin: 0; font-weight: 600; } .plan-nom small { color: var(--gris); font-weight: 500; }
+.plan .rangee { gap: 2px; margin: 4px 0 0; }
+.coupe { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .coupe label { display: flex; align-items: center; gap: 6px; } .coupe input { width: 84px; }
+.frise .coupe { display: block; }
+#ecran, .avis video { display: block; width: min(100%, 300px); aspect-ratio: 9/16; background: #000; border-radius: 10px; margin: 12px 0; }
+@media (max-width: 760px) { .plan .btn { padding-inline: 8px; } }
+
 @media (max-width: 760px) {
   body { padding-left: 0; padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
   .cote { display: none; }

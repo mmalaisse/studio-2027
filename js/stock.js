@@ -4,7 +4,7 @@
   'use strict';
   const S = window.S = window.S || {};
   const P = 'vie:marque:';
-  const COLLECTIONS = ['notes', 'theme', 'idees', 'projets', 'decorticages', 'chat', 'montage', 'prefs', 'brouillons'];
+  const COLLECTIONS = ['notes', 'theme', 'idees', 'projets', 'decorticages', 'chat', 'montage', 'prefs', 'brouillons', 'tournages', 'suivi'];
   const INTERDIT = ['__proto__', 'constructor', 'prototype'];
   const objet = v => !!v && typeof v === 'object' && !Array.isArray(v);
 
@@ -99,7 +99,7 @@
   // ---------- export / import ----------
   const vide = v => v == null || v === '' || (Array.isArray(v) && !v.length);
   const sansDate = d => { const x = Object.assign({}, d); delete x.maj; return JSON.stringify(x, Object.keys(x).sort()); };
-  const UNIQUES = ['theme', 'prefs', 'brouillons', 'notes', 'montage'];
+  const UNIQUES = ['theme', 'prefs', 'brouillons', 'notes', 'montage', 'tournages', 'suivi'];
 
   function exporter() {
     const collections = {};

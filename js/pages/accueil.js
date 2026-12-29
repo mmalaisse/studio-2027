@@ -6,8 +6,8 @@
     ['Trouver ton thème', 'theme', 'Réponds aux questions et remplis ta fiche.'],
     ['Noter des idées', 'idees', 'Vide tout ce que tu as en tête, on trie après.'],
     ['Écrire un script', 'projets', 'Une idée, trois accroches, 60 à 110 mots.'],
-    ['Tourner', 'projets', 'Coche les plans au fur et à mesure.'],
-    ['Monter', 'montage', 'Suis la liste, puis analyse ton export.'],
+    ['Tourner', 'filmer', 'Cinq plans de 10 secondes, sur ce que tu fais déjà.'],
+    ['Monter', 'atelier', 'Choisis tes vidéos, l\'app propose le montage.'],
     ['Publier et regarder les chiffres', 'calendrier', 'Note les chiffres et garde ce qui marche.']
   ];
 
@@ -57,7 +57,7 @@
             <div><dt>Prise</dt><dd>${p ? p.statut || 'à écrire' : 'aucune'}</dd></div>
             <div><dt>Date prévue</dt><dd>${(p && S.dateFr(p.date)) || 'pas encore'}</dd></div>
           </dl>
-          <a class="btn jaune" href="${p ? '#/projets/' + encodeURIComponent(p.id) : '#/idees'}">${p ? 'Reprendre cette vidéo' : 'Noter une idée'}</a>
+          <a class="btn jaune" href="${p ? (p.statut === 'à monter' ? '#/atelier/' : '#/projets/') + encodeURIComponent(p.id) : '#/filmer'}">${p ? 'Reprendre cette vidéo' : 'Voir quoi filmer aujourd\'hui'}</a>
         </div>
       </section>
 

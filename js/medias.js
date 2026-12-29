@@ -70,5 +70,7 @@
 
   const effacer = id => tx('readwrite', s => s.delete(IDBKeyRange.bound(id + ':', id + ':￿'))).catch(() => { });
 
-  S.Medias = { charger, aller, vignettes, remplir, effacer };
+  const garder = (cle, v) => tx('readwrite', s => s.put(v, cle)), lire = cle => tx('readonly', s => s.get(cle)).catch(() => null), retirer = cle => tx('readwrite', s => s.delete(cle)).catch(() => { });
+
+  S.Medias = { garder, lire, retirer, charger, aller, vignettes, remplir, effacer };
 })();

@@ -8,3 +8,5 @@ Site statique (HTML, CSS, JS), sans build. En local : `python -m http.server` da
 - IA en ligne : clé Gemini gratuite à mettre dans Réglages. Les vidéos analysées par l'IA partent chez Google.
 - IA locale : Ollama, avec `OLLAMA_ORIGINS` limité à l'adresse du site.
 - La sauvegarde vient de `/vie-hub/commun/sauvegarde.js` (même adresse) : anciennes versions gardées 60 jours, copie dans un dépôt privé si un jeton est branché.
+- Filmer : cinq plans selon ce que tu fais aujourd'hui (lu dans Ma vie, sur l'appareil, jamais écrit).
+- Monter : tri des plans, coupes sur le rythme, voix sans les blancs, sous-titres, aperçu, export 1080x1920 et partage (`js/clips.js`). Les vidéos ne quittent pas l'appareil ; après fermeture il faut les rechoisir.

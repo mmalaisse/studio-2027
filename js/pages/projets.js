@@ -28,7 +28,8 @@
       <input class="titre" type="text" aria-label="Titre de la vidéo" ${lie('projets', id, 'titre')} value="${p.titre || ''}" placeholder="Titre, style série">
       <div class="rangee">
         <button class="btn jaune" data-action="prompteur" data-id="${id}">Ouvrir le prompteur</button>
-        <a class="btn" href="#/montage/${id}">Aide au montage</a>
+        <a class="btn" href="#/atelier/${id}">Monter avec mes plans</a>
+        <a class="btn" href="#/montage/${id}">Vérifier</a>
       </div>
 
       <section class="bloc">
@@ -116,6 +117,7 @@
   S.actions['projet-suppr'] = b => {
     if (!confirm('Supprimer cette vidéo et son script ? C\'est définitif.')) return;
     S.Stock.supprimer('projets', b.dataset.id);
+    S.Medias.effacer('at:' + b.dataset.id); S.Medias.retirer('voix:' + b.dataset.id); S.Medias.retirer('musique:' + b.dataset.id);
     location.hash = '#/projets';
   };
 })();

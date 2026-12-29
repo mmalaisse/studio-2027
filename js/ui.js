@@ -64,7 +64,7 @@
     zone.innerHTML = rendre(pages[r.nom].html(r.param));
     $$('[data-page]').forEach(a => { if (a.dataset.page === r.nom) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     const plus = $('#bouton-plus');
-    if (plus) plus.classList.toggle('actif', !['accueil', 'decortiquer', 'idees', 'projets'].includes(r.nom));
+    if (plus) plus.classList.toggle('actif', !['accueil', 'filmer', 'atelier', 'idees'].includes(r.nom));
     document.title = (pages[r.nom].titre || 'Studio') + ' · Studio 2027';
     if (pages[r.nom].apres) pages[r.nom].apres(r.param);
     if (garde) {
