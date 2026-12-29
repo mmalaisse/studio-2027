@@ -193,6 +193,7 @@ fieldset.bloc legend { padding: 0 6px; }
 #etat.erreur { background: #8c1d18; }
 
 /* filmer, monter */
+.ligne-routine { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .ligne-routine .coche { flex: 1; }
 .tourne { list-style: none; padding: 0; } .tourne li { border-bottom: 1px solid var(--trait); margin: 0; } .tourne .coche { min-height: 56px; font-size: 1.08rem; }
 .sujets button { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; width: 100%; min-height: 56px; padding: 12px 4px; background: none; border: 0; color: inherit; font: 400 1rem var(--corps); text-align: left; cursor: pointer; }
 .sujets strong { font-size: 1.1rem; }

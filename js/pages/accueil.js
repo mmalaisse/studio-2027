@@ -39,6 +39,18 @@
     } catch { return false; }
   }
 
+  // 15 minutes par jour : trois gestes, cochés tout seuls quand c'est possible
+  function routine() {
+    const d = S.jour(), t = S.Stock.doc('tournages', d) || {}, r = (S.Stock.doc('prefs', 'routine') || {})[d] || {};
+    const auj = x => x && S.jour(new Date(x)) === d;
+    const l = [
+      ['filmer', 'Filmer 3 plans de ma journée', '5 min', '#/filmer', (t.plans || []).filter(p => p.fait).length >= 3],
+      ['noter', 'Noter une idée ou une phrase', '2 min', '#/idees', S.Stock.liste('idees').some(x => auj(x.cree || x.maj))],
+      ['avancer', 'Avancer une vidéo d\'une étape', '8 min', '#/' + (prochaine() ? 'projets/' + encodeURIComponent(prochaine().id) : 'projets'), S.Stock.liste('projets').some(x => auj(x.maj))]
+    ];
+    return h`<h2>Tes 15 minutes du jour</h2><ul class="tourne">${l.map(([k, n, m, u, ok]) => h`<li class="ligne-routine"><label class="coche"><input type="checkbox" ${lie('prefs', 'routine', d + '.' + k)} ${ok || r[k] ? h`checked` : ''}><span>${n} <small>${m}</small></span></label><a href="${u}">Ouvrir</a></li>`)}</ul>`;
+  }
+
   S.pages.accueil = {
     titre: 'Accueil',
     html() {
@@ -60,6 +72,8 @@
           <a class="btn jaune" href="${p ? (p.statut === 'à monter' ? '#/atelier/' : '#/projets/') + encodeURIComponent(p.id) : '#/filmer'}">${p ? 'Reprendre cette vidéo' : 'Voir quoi filmer aujourd\'hui'}</a>
         </div>
       </section>
+
+      ${examens ? '' : routine()}
 
       <h2>Étape ${i + 1} sur ${ETAPES.length} : ${nom.toLowerCase()}</h2>
       <ol class="etapes" aria-label="Les étapes">${ETAPES.map((e, k) => h`<li class="${k < i ? 'faite' : k === i ? 'ici' : ''}"${k === i ? h` aria-current="step"` : ''}><a href="#/${e[1]}">${e[0]}</a></li>`)}</ol>

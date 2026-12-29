@@ -5,7 +5,8 @@
 
   // [mots reconnus, plans]
   const PLANS = [
-    [/nag|piscine|nat(ation)?/i, ['Le sac qu\'on prépare, bonnet et lunettes posés', 'Tes pieds au bord de l\'eau', 'Un aller filmé du bord, téléphone posé', 'Ta tête à la sortie, essoufflé, sans parler', 'Le chrono ou la distance sur la montre']],
+    [/encha[iî]nement|semi-ironman/i, ['Le vélo posé, les chaussures de course prêtes', 'Le passage du vélo à la course, sans coupure', 'Tes jambes bizarres, premiers pas', 'Ton visage, une phrase vraie', 'La montre à la fin']],
+    [/nag|piscine|natation/i, ['Le sac qu\'on prépare, bonnet et lunettes posés', 'Tes pieds au bord de l\'eau', 'Un aller filmé du bord, téléphone posé', 'Ta tête à la sortie, essoufflé, sans parler', 'Le chrono ou la distance sur la montre']],
     [/v[ée]lo|cycl/i, ['Les chaussures qu\'on clipse', 'La route vue du guidon, 5 secondes', 'Un passage devant le téléphone posé par terre', 'La pause : gourde, paysage, silence', 'Les kilomètres à l\'arrivée']],
     [/cour(ir|se)|run|footing|ironman|triathlon|sortie longue|fractionn/i, ['Les lacets, en gros plan', 'Tu passes devant le téléphone posé au sol', 'Le bruit des pas et du souffle, image de la route', 'Ton visage juste après, une phrase vraie', 'La montre à l\'arrivée']],
     [/[ée]chec|elo|ouverture|partie|tactique/i, ['Ta main qui joue un coup, en gros plan', 'L\'horloge qui tourne', 'Ton visage quand tu réfléchis', 'L\'écran au moment de l\'erreur', 'Le classement, avant et après']],
@@ -25,6 +26,7 @@
     const auj = S.jour(), l = [], ajoute = (t, d) => { t = String(t || '').trim(); if (t && !l.some(x => x.t === t)) l.push({ t: t.slice(0, 120), d }); };
     const a = lireVie('vie:annee2027:actions')[auj];
     ((a && Array.isArray(a.items)) ? a.items : []).forEach(x => x && ajoute(x.t, 'prévu aujourd\'hui'));
+    Object.values(lireVie('vie:sport:prepasem')).forEach(s => ((s && s.items) || []).forEach(x => { if (x && x.date === auj && x.statut !== 'saute') ajoute(x.nom, 'séance du jour'); }));
     Object.values(lireVie('vie:hub:taches')).forEach(x => { if (x && x.date === auj && !x.fait) ajoute(x.titre, 'prévu aujourd\'hui'); });
     S.Stock.liste('projets').filter(p => p.statut === 'à tourner').forEach(p => ajoute(p.titre, 'script à tourner'));
     if (l.length < 4) Object.values(lireVie('vie:annee2027:objectifs')).forEach(g => g && ajoute(g.court || g.titre, 'objectif'));

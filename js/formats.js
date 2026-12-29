@@ -1,5 +1,14 @@
 // Banque de formats génériques, utilisable sans IA. [nom, principe, accroche à adapter]
 window.S.FORMATS = [
+  ['Journée à l\'heure près', 'Chaque moment avec son heure à l\'écran, un plan d\'une à deux secondes par action.', 'une journée chez moi, heure par heure.'],
+  ['Mission du jour', 'Annonce un but, filme le trajet, montre le résultat là où tu as commencé.', 'aujourd\'hui, une seule mission.'],
+  ['Je me prépare et je raconte', 'Face caméra en faisant autre chose, une seule histoire.', 'le temps que je me prépare, je te raconte un truc.'],
+  ['Compte à rebours', 'Un départ ou une échéance proche, on vit les préparatifs.', 'je pars dans cinq heures et rien n\'est prêt.'],
+  ['Le débat posé', 'Une question qui divise, ton avis, puis tes proches répondent.', 'il faut qu\'on règle ça une bonne fois.'],
+  ['Nouveau chapitre', 'Un changement de vie : d\'où tu pars, le chantier, ce que ça change.', 'j\'ai décidé de changer un truc.'],
+  ['La bande', 'Tes proches ou ton lieu de vie, pris sur le vif.', 'voilà avec qui je vis mes journées.'],
+  ['Du réveil au noir', 'Commence au saut du lit, finis lumière éteinte, sans conclusion parlée.', 'debout. on a du boulot.'],
+  ['L\'année en éclairs', 'Des dizaines de moments d\'une seconde, une seule voix off. Garde un plan par jour dès janvier.', 'il s\'est passé beaucoup trop de choses.'],
   ['Avant / après', 'Le résultat d\'abord, puis le point de départ.', 'voilà où j\'en suis. et voilà d\'où je pars.'],
   ['Le résultat d\'abord', 'Montre la fin en 2 secondes, puis comment tu y es arrivé.', 'j\'ai réussi à faire ça. je te montre comment.'],
   ['Épisode 1 d\'une série', 'Un défi suivi sur plusieurs vidéos, même titre, même intro.', 'jour 1 : je me lance un truc.'],
