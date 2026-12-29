@@ -1,7 +1,7 @@
 // Réseau d'abord, copie locale si on est hors ligne.
 // L'origine est partagée avec d'autres apps : on ne touche qu'aux caches « studio-2027-* ».
-const CACHE = 'studio-2027-v2';
-const FICHIERS = ["./", "index.html", "style.css", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "/vie-hub/commun/sauvegarde.js", "js/stock.js", "js/ui.js", "js/ia.js", "js/medias.js", "js/formats.js", "js/analyse.js", "js/clips.js", "js/pages/filmer.js", "js/pages/atelier.js", "js/pages/accueil.js", "js/pages/theme.js", "js/pages/decortiquer.js", "js/pages/idees.js", "js/pages/projets.js", "js/pages/prompteur.js", "js/pages/montage.js", "js/pages/calendrier.js", "js/pages/chat.js", "js/pages/reglages.js", "js/app.js"];
+const CACHE = 'studio-2027-v3';
+const FICHIERS = ["./", "index.html", "style.css", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "/vie-hub/commun/sauvegarde.js", "js/stock.js", "js/ui.js", "js/ia.js", "js/medias.js", "js/formats.js", "js/analyse.js", "js/clips.js", "js/meme.js", "js/pages/boutique.js", "js/pages/progres.js", "js/pages/filmer.js", "js/pages/atelier.js", "js/pages/accueil.js", "js/pages/theme.js", "js/pages/decortiquer.js", "js/pages/idees.js", "js/pages/projets.js", "js/pages/prompteur.js", "js/pages/montage.js", "js/pages/calendrier.js", "js/pages/chat.js", "js/pages/reglages.js", "js/app.js"];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(FICHIERS.map(f => c.add(f).catch(() => { })))).then(() => self.skipWaiting()));

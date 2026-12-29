@@ -192,6 +192,18 @@ fieldset.bloc legend { padding: 0 6px; }
 #etat.vu { opacity: 1; }
 #etat.erreur { background: #8c1d18; }
 
+/* meme studio */
+.onglets { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 16px; }
+.onglets a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 8px 16px; border: 1.5px solid currentColor; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.onglets a[aria-current] { background: var(--jaune); color: #17181c; border-color: var(--jaune); }
+.memes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.memes li { margin: 0; } .memes button { width: 100%; height: 100%; display: flex; flex-direction: column; gap: 6px; padding: 0 0 8px; background: none; border: 0; color: inherit; font: 500 .95rem/1.3 var(--corps); text-align: left; cursor: pointer; }
+.memes img, .fiche-meme img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; background: #fff; }
+.memes small { color: var(--gris); }
+.fiche-meme { display: grid; grid-template-columns: minmax(140px, 260px) 1fr; gap: 20px; align-items: start; }
+.preserve { white-space: pre-wrap; }
+@media (max-width: 560px) { .fiche-meme { grid-template-columns: 1fr; } .fiche-meme img { max-width: 260px; } }
+
 /* filmer, monter */
 .ligne-routine { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .ligne-routine .coche { flex: 1; }
 .tourne { list-style: none; padding: 0; } .tourne li { border-bottom: 1px solid var(--trait); margin: 0; } .tourne .coche { min-height: 56px; font-size: 1.08rem; }
